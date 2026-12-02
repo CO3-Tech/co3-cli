@@ -1,29 +1,29 @@
-# Generated for co3 1.0.9. Edits are overwritten by the next release.
+# Generated for co3 1.0.10. Edits are overwritten by the next release.
 class Co3 < Formula
   desc "Command-line interface for the CO3 API"
   homepage "https://docs.co3.tech"
-  version "1.0.9"
+  version "1.0.10"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.9/co3_1.0.9_darwin-arm64.tar.gz"
-      sha256 "873111df176d979f47a18df7f327f59a76c182681be432bbe07ede11e3e377e7"
+      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.10/co3_1.0.10_darwin-arm64.tar.gz"
+      sha256 "ed78764ccc02517fe1cd3a79cfd42fb61224f098825c2a56a8d123418f4dbfcb"
     end
     on_intel do
-      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.9/co3_1.0.9_darwin-x64.tar.gz"
-      sha256 "dbe540a92974991f2c1b1a623843d13e62a24811457e37637e55863b8ae6105c"
+      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.10/co3_1.0.10_darwin-x64.tar.gz"
+      sha256 "bea8a769aa721a193724fbcef44860d97c5644bdf66fac5df6122e9e9cdd0b4d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.9/co3_1.0.9_linux-arm64.tar.gz"
-      sha256 "562c4554db9e4f43c0a793efb550715133a96b7e965d9d99c3b974b9dc5da35d"
+      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.10/co3_1.0.10_linux-arm64.tar.gz"
+      sha256 "6c4aa3850a745dfe7a5d3a6031f30009422ac949313a06b19607c7658ecb6f02"
     end
     on_intel do
-      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.9/co3_1.0.9_linux-x64.tar.gz"
-      sha256 "9d24d16f3eb0ce471a7450a981936abb7a030a106991df584fcf73df17f4793a"
+      url "https://github.com/CO3-Tech/co3-cli/releases/download/v1.0.10/co3_1.0.10_linux-x64.tar.gz"
+      sha256 "39126345b44d4e17bb50359e590fecaec8f283591c92933cd460263b354f5381"
     end
   end
 
